@@ -1,0 +1,28 @@
+{
+  "name": "doubtsphere",
+  "version": "1.0.0",
+  "description": "DoubtSphere — Peer Doubt-Solving Platform (Local College Demonstration Project)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "chart.js": "^4.6.3",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-chartjs-2": "^6.0.0",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}
